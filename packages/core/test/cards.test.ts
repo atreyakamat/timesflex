@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { cardSheetHtml, escapeHtml, firstScans, notScanned, type StudentCard } from '../src/cards.ts';
+import { cardSheetHtml, escapeHtml, firstScans, notScanned, type StudentCard } from '../src/cards';
 
 const card = (over: Partial<StudentCard> = {}): StudentCard => ({ studentId: 's1', name: 'Aarav', rollNo: 'A01', divisionId: 'd', divisionName: 'SY A', code: 'TF1.s1.sig', ...over });
 
